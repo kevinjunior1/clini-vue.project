@@ -1,4 +1,5 @@
-# Digital Patient Check-in System
+ Names:iragena mucyo kevin berthrand and kundabera sifa
+
 
 A comprehensive Vue.js application that demonstrates core programming concepts through a patient clinic management system with interactive health guide game.
 
