@@ -34,7 +34,7 @@
                   v-model="formData.nationalID"
                   :class="{ 'is-invalid': errors.nationalID }"
                   placeholder="e.g., 1234567890123"
-                  required
+                
                 >
                 <div class="invalid-feedback" v-if="errors.nationalID">
                   {{ errors.nationalID }}
@@ -48,6 +48,7 @@
                   class="form-control" 
                   id="phone"
                   v-model="formData.phone"
+                   placeholder="+250"+250
                 >
               </div>
 

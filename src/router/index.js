@@ -3,6 +3,7 @@ import CheckIn from '../views/CheckIn.vue'
 import Profile from '../views/Profile.vue'
 import Help from '../views/Help.vue'
 import HealthGuide from '../views/HealthGuide.vue'
+import Settings from '../views/Settings.vue'
 
 const routes = [
   {
@@ -24,6 +25,11 @@ const routes = [
     path: '/health-guide',
     name: 'HealthGuide',
     component: HealthGuide
+  },
+  {
+    path: '/settings',
+    name: 'Settings',
+    component: Settings
   }
 ]
 
